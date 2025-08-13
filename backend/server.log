@@ -1,0 +1,6 @@
+[dotenv@17.2.1] injecting env (4) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+connected to mongodb
+Server is running on port 3000
+API endpoints available at:
+  POST http://localhost:3000/songs
+  GET  http://localhost:3000/songs?mood=sad
